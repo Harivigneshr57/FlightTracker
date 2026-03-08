@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Tracker</title>
+    <link rel="stylesheet" href="flightTracker.css">
+    <script src="https://kit.fontawesome.com/98e2b2ba81.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="flightTracker.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="title flex">
+            <div class="flight-icon flex">
+                <i class="fa-solid fa-plane"></i>
+            </div>
+            <h2>Flight Tracker</h2>
+        </div>
+        <div class="nav flex">
+            <ul>Home</ul>
+            <ul>All Flight</ul>
+        </div>
+    </header>
+    <main class="flex">
+        <div class="flex about">
+            <h1>Track Your Flight in Real-Time</h1>
+            <h6>Get instant updates on flight status, delays, and arrival times</h6>
+            <h6>with our minimalist flight tracker</h6>
+        </div>
+        <div class="flex flightSearch">
+            <div class="input">
+                <input id="input" type="text" placeholder="Enter Flight Number" required>
+                <i class="fa-solid fa-magnifying-glass icon"></i>
+            </div>
+            <button id="check"><i class="fas fa-location-arrow"></i>  Track Flight</button>
+        </div>
+        <div class="sec4">
+
+        </div>
+        <div class="flex flights">
+
+        </div>
+    </main>
+    <footer class="flex">
+        <i class="fas fa-plane"></i>
+        <h2>No Flight Tracked Yet</h2>
+        <h6>Enter a flight number above to get started</h6>
+    </footer>
+</body>
+
+</html>
